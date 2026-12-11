@@ -1,0 +1,11 @@
+venv/
+.venv/
+Lib/
+Scripts/
+Include/
+__pycache__/
+*.pyc
+.vscode/
+model/
+share/
+pyvenv.cfg
